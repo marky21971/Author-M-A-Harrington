@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -309,6 +309,16 @@
 
     footer p { margin: 5px; }
 
+    .support-image {
+      display: block;
+      width: 100%;
+      max-width: 750px;
+      height: auto;
+      margin: 25px auto 35px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    }
+
     @media (max-width: 720px) {
       .hero {
         grid-template-columns: 1fr;
@@ -325,15 +335,6 @@
       .book-cover { height: 290px; }
       .navigation { gap: 8px 16px; }
     }
-   .support-image {
-  display: block;
-  width: 100%;
-  max-width: 750px;
-  height: auto;
-  margin: 25px auto 35px;
-  border-radius: 14px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
-} 
   </style>
 </head>
 
@@ -342,15 +343,13 @@
     <a class="brand" href="index.html">M. A. Harrington</a>
     <p class="brand-subtitle">Author &amp; Story Collection</p>
 
-    
-<nav class="navigation" aria-label="Main navigation">
-  <a href="index.html">Home</a>
-  <a href="#about">About Me</a>
-  <a href="#literary-children">My Books</a>
-  <a href="#support">Support My Work</a>
-  <a href="#contact">Contact</a>
-</nav>
-
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#literary-children">My Books</a>
+      <a href="#support">Support My Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main>
@@ -483,63 +482,58 @@
       </div>
     </section>
 
-   
+    <section class="action-strip" id="support">
+      <div class="section-inner">
 
-<section class="action-strip" id="support">
-  <div class="section-inner">
+        <span class="eyebrow">A Little Appreciation Goes a Long Way</span>
 
-    <span class="eyebrow">A Little Appreciation Goes a Long Way</span>
+        <img
+          src="support-author.jpg"
+          alt="A cosy reading nook with an open book, coffee, cake, cookies and a sleeping ginger cat"
+          class="support-image"
+        >
 
-    <img
-      src="support-author.jpg"
-      alt="A cosy reading nook with an open book, coffee, cake, cookies and a sleeping ginger cat"
-      class="support-image"
-    >
+        <h2>Stories Are Free. <span class="gold">Your Support Helps Them Grow.</span></h2>
 
-    <h2>Stories Are Free. <span class="gold">Your Support Helps Them Grow.</span></h2>
+        <p>
+          Every story on my website is freely available because
+          I believe stories should be shared and enjoyed by everyone.
+        </p>
 
-    <p>
-      Every story on my website is freely available because
-      I believe stories should be shared and enjoyed by everyone.
-    </p>
+        <p>
+          If one of my stories has entertained you, touched your
+          heart, made you think, or simply given you a little escape
+          into another world, you are welcome to support my writing.
+        </p>
 
-    <p>
-      If one of my stories has entertained you, touched your
-      heart, made you think, or simply given you a little escape
-      into another world, you are welcome to support my writing.
-    </p>
+        <p>
+          Perhaps you'd like to buy me a coffee, a snack, or simply
+          contribute a little encouragement toward creating the
+          next story. Every gesture, no matter how small, is
+          genuinely appreciated.
+        </p>
 
-    <p>
-      Perhaps you'd like to buy me a coffee, a snack, or simply
-      contribute a little encouragement toward creating the
-      next story. Every gesture, no matter how small, is
-      genuinely appreciated.
-    </p>
+        <a
+          href="https://paypal.me/bautistaroselyn271"
+          class="button button-gold"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ♥ Support My Writing
+        </a>
 
-    <a
-      href="https://paypal.me/bautistaroselyn271"
-      class="button button-gold"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      ♥ Support My Writing
-    </a>
+        <p>
+          If you've enjoyed a story, perhaps you'd like to leave
+          the author a coffee and a little something to nibble on.
+        </p>
 
-    <p>
-      If you've enjoyed a story, perhaps you'd like to leave
-      the author a coffee and a little something to nibble on.
-    </p>
+        <p>
+          Thank you for reading, sharing, and helping these stories
+          continue. Your support is never expected, but always appreciated.
+        </p>
 
-    <p>
-      Thank you for reading, sharing, and helping these stories
-      continue. Your support is never expected, but always appreciated.
-    </p>
-
-  </div>
-</section>
-
-
-       
+      </div>
+    </section>
 
     <section class="section books-section" id="literary-children">
       <div class="section-inner">
@@ -559,10 +553,15 @@
         </div>
 
         <div class="book-grid">
+
+          <!-- PERFECT FIT -->
+
           <article class="book-card">
+
             <a href="perfect-fit-preview.html"
                class="book-cover-link"
-               aria-label="Read the preview of Perfect Fit">
+               aria-label="Explore Perfect Fit">
+
               <img src="cover.jpg"
                    alt="Perfect Fit by M. A. Harrington"
                    class="book-cover"
@@ -570,10 +569,12 @@
             </a>
 
             <h3>Perfect Fit</h3>
+
             <p class="book-tagline">
               Sometimes the connections that change our lives
               are the ones we never expected.
             </p>
+
             <p>
               A heartfelt story exploring love, understanding,
               empathy, and the unexpected connections that
@@ -582,36 +583,50 @@
               themselves to see one another differently.
             </p>
 
-           
-<div class="book-actions">
-  <a href="perfect-fit-preview.html"
-     class="button button-outline">
-    Read the Preview
-  </a>
-  <a href="perfect-fit-full.html"
-     class="button button-gold">
-    Read / Download Free
-  </a>
-</div>
+            <div class="book-actions">
 
-              <a href="story-ideas.html" class="button button-outline">
+              <a href="perfect-fit-preview.html"
+                 class="button button-outline">
+                Read the Preview
+              </a>
+
+              <a href="perfect-fit-full.html"
+                 class="button button-gold">
+                Read / Download Free
+              </a>
+
+              <a href="story-ideas.html"
+                 class="button button-outline">
                 The Story Behind the Book
               </a>
-              </div>
-              <p class="translation-note">Want to read in another language?</p>
-              <div class="translation-links">
-                <a href="https://translate.google.com/"
-                   target="_blank" rel="noopener noreferrer">Google Translate</a>
-                <a href="https://www.deepl.com/translator"
-                   target="_blank" rel="noopener noreferrer">DeepL</a>
-              </div>
+
             </div>
+
+            <p class="translation-note">
+              Want to read in another language?
+            </p>
+
+            <div class="translation-links">
+              <a href="https://translate.google.com/"
+                 target="_blank"
+                 rel="noopener noreferrer">Google Translate</a>
+
+              <a href="https://www.deepl.com/translator"
+                 target="_blank"
+                 rel="noopener noreferrer">DeepL</a>
+            </div>
+
           </article>
 
+
+          <!-- A PRINCESS WISH -->
+
           <article class="book-card">
+
             <a href="A-Princess-Wish-preview.html"
                class="book-cover-link"
                aria-label="Discover A Princess Wish">
+
               <img src="princess-wish-cover.png"
                    alt="A Princess Wish by M. A. Harrington"
                    class="book-cover"
@@ -619,16 +634,19 @@
             </a>
 
             <h3>A Princess Wish</h3>
+
             <p class="book-tagline">
               One shooting star. One heartfelt wish.
               One Christmas that changes everything.
             </p>
+
             <p>
               In a beautiful kingdom in Nigeria, Princess
               Rosalina has everything a princess could wish
               for—except someone who will love her for who
               she truly is.
             </p>
+
             <p>
               With her loyal best friend Wendy by her side,
               Rosalina discovers that true love means much
@@ -636,6 +654,7 @@
               generosity, patience, and finding people with
               whom you can share your heart.
             </p>
+
             <p>
               Filled with Christmas magic, Nigerian traditions,
               laughter, and a joyful celebration, this is a
@@ -644,31 +663,44 @@
             </p>
 
             <div class="book-actions">
+
               <a href="A-Princess-Wish-preview.html"
                  class="button button-outline">
                 Discover the Story
               </a>
-            
-<a href="A-Princess-Wish-full.html"
-   class="button button-gold">
-  Read the Complete Story
-</a>
- </div>
 
-              <p class="translation-note">Want to read in another language?</p>
-              <div class="translation-links">
-                <a href="https://translate.google.com/"
-                   target="_blank" rel="noopener noreferrer">Google Translate</a>
-                <a href="https://www.deepl.com/translator"
-                   target="_blank" rel="noopener noreferrer">DeepL</a>
-              </div>
+              <a href="A-Princess-Wish-full.html"
+                 class="button button-gold">
+                Read the Complete Story
+              </a>
+
             </div>
+
+            <p class="translation-note">
+              Want to read in another language?
+            </p>
+
+            <div class="translation-links">
+              <a href="https://translate.google.com/"
+                 target="_blank"
+                 rel="noopener noreferrer">Google Translate</a>
+
+              <a href="https://www.deepl.com/translator"
+                 target="_blank"
+                 rel="noopener noreferrer">DeepL</a>
+            </div>
+
           </article>
 
+
+          <!-- GOZEL -->
+
           <article class="book-card">
+
             <a href="gozel-preview.html"
                class="book-cover-link"
-               aria-label="Read the preview of Gozel">
+               aria-label="Explore Gozel">
+
               <img src="Gozel-book-cover.jpg"
                    alt="Gozel by M. A. Harrington"
                    class="book-cover"
@@ -676,10 +708,12 @@
             </a>
 
             <h3>Gozel</h3>
+
             <p class="book-tagline">
               A remarkable horse. Unexpected connections.
               A future worth protecting.
             </p>
+
             <p>
               In Turkmenistan, Zara and her magnificent
               Akhal-Teke stallion, Gozel, share a bond built
@@ -688,12 +722,14 @@
               and a connection that reaches far beyond
               the competition arena.
             </p>
+
             <p>
               Beneath the romance lies another important
               story: the freedom of a remarkable horse and
               the effort to protect the habitat and future
               of the Akhal-Teke breed.
             </p>
+
             <p>
               Gozel is a story about love, compassion,
               responsibility, and protecting what matters
@@ -701,30 +737,44 @@
             </p>
 
             <div class="book-actions">
-              <a href="gozel-preview.html" class="button button-outline">
+
+              <a href="gozel-preview.html"
+                 class="button button-outline">
                 Read the First Five Chapters
               </a>
-           
-<a href="gozel-full.html"
-   class="button button-gold">
-  Read the Complete Story
-</a>
 
+              <a href="gozel-full.html"
+                 class="button button-gold">
+                Read the Complete Story
+              </a>
 
-              <p class="translation-note">Want to read in another language?</p>
-              <div class="translation-links">
-                <a href="https://translate.google.com/"
-                   target="_blank" rel="noopener noreferrer">Google Translate</a>
-                <a href="https://www.deepl.com/translator"
-                   target="_blank" rel="noopener noreferrer">DeepL</a>
-              </div>
             </div>
+
+            <p class="translation-note">
+              Want to read in another language?
+            </p>
+
+            <div class="translation-links">
+              <a href="https://translate.google.com/"
+                 target="_blank"
+                 rel="noopener noreferrer">Google Translate</a>
+
+              <a href="https://www.deepl.com/translator"
+                 target="_blank"
+                 rel="noopener noreferrer">DeepL</a>
+            </div>
+
           </article>
 
+
+          <!-- THIRTY SECONDS -->
+
           <article class="book-card">
+
             <a href="preview.html"
                class="book-cover-link"
-               aria-label="Read the preview of Thirty Seconds">
+               aria-label="Explore Thirty Seconds">
+
               <img src="30-seconds-cover.jpg"
                    alt="Thirty Seconds by M. A. Harrington"
                    class="book-cover"
@@ -732,12 +782,17 @@
             </a>
 
             <h3>Thirty Seconds</h3>
-            <p class="book-tagline">Thirty seconds can change everything.</p>
+
+            <p class="book-tagline">
+              Thirty seconds can change everything.
+            </p>
+
             <p>
               One journey. One devastating moment. And a
               reminder that life can change in the blink
               of an eye.
             </p>
+
             <p>
               This moving story explores family, lost time,
               second chances, and the people who matter most.
@@ -745,6 +800,7 @@
               better future that we forget to cherish the
               people waiting for us in the present.
             </p>
+
             <p>
               It is an invitation to reflect on love,
               opportunity, and the precious time we have
@@ -752,26 +808,36 @@
             </p>
 
             <div class="book-actions">
-              <a href="preview.html" class="button button-outline">
+
+              <a href="preview.html"
+                 class="button button-outline">
                 Read the Preview
               </a>
-             
-<a href="30-seconds-full.html"
-   class="button button-gold">
-  Read the Complete Story
-</a>
 
+              <a href="30-seconds-full.html"
+                 class="button button-gold">
+                Read the Complete Story
+              </a>
 
-              <p class="translation-note">Want to read in another language?</p>
-              <div class="translation-links">
-                <a href="https://translate.google.com/"
-                   target="_blank" rel="noopener noreferrer">Google Translate</a>
-                <a href="https://www.deepl.com/translator"
-                   target="_blank" rel="noopener noreferrer">DeepL</a>
-              </div>
             </div>
+
+            <p class="translation-note">
+              Want to read in another language?
+            </p>
+
+            <div class="translation-links">
+              <a href="https://translate.google.com/"
+                 target="_blank"
+                 rel="noopener noreferrer">Google Translate</a>
+
+              <a href="https://www.deepl.com/translator"
+                 target="_blank"
+                 rel="noopener noreferrer">DeepL</a>
+            </div>
+
           </article>
-      
+
+
           <!-- UMA-ANI: THE TOWN THAT ASCENDED -->
 
           <article class="book-card">
@@ -792,46 +858,56 @@
               A village hidden by mist. A secret waiting to be uncovered.
             </p>
 
-           
+            <p>
+              Inspired by historical accounts in Nigeria of a thriving
+              town said to have vanished in the middle of the night,
+              Umu-Ani brings an extraordinary mystery to life.
+            </p>
 
-           
-<p>
-  Inspired by historical accounts in Nigeria of a thriving
-  town said to have vanished in the middle of the night,
-  Umu-Ani brings an extraordinary mystery to life.
-</p>
+            <p>
+              Set between what are now Oyo and Osun states, this
+              historical fiction adventure takes readers into a hidden
+              Nigerian village protected by an ancient mist and a
+              mysterious Pillar. When outsiders finally find their way
+              in, the fate of an entire community hangs in the balance.
+            </p>
 
-<p>
-  Set between what are now Oyo and Osun states, this
-  historical fiction adventure takes readers into a hidden
-  Nigerian village protected by an ancient mist and a
-  mysterious Pillar. When outsiders finally find their way
-  in, the fate of an entire community hangs in the balance.
-</p>
+            <p>
+              What happened to Uma-Ani? And what secrets were
+              powerful enough to make a town disappear?
+            </p>
 
-<p>
-  What happened to Uma-Ani? And what secrets were
-  powerful enough to make a town disappear?
-</p>
             <div class="book-actions">
+
               <a href="uma-ani.html"
                  class="button button-gold">
                 Explore the Story
               </a>
+
             </div>
 
           </article>
 
+
+          <!-- FIVE HEARTS, ONE HOME -->
+
           <article class="book-card">
 
             <a href="five-hearts-one-home.html"
-               class="book-cover-link">
+               class="book-cover-link"
+               aria-label="Explore Five Hearts, One Home">
+
               <img src="5-hearts-one-home-cover.jpg"
-                   alt="Five Hearts, One Home"
-                   class="book-cover">
+                   alt="Five Hearts, One Home by M. A. Harrington"
+                   class="book-cover"
+                   loading="lazy">
             </a>
 
             <h3>Five Hearts, One Home</h3>
+
+            <p class="book-tagline">
+              Love has many forms. Home is where hearts belong.
+            </p>
 
             <p>
               A story about love, belonging, and the many ways people
@@ -842,6 +918,7 @@
             </p>
 
             <div class="book-actions">
+
               <a href="five-hearts-one-home.html"
                  class="button button-outline">
                 Read the Preview
@@ -851,49 +928,57 @@
                  class="button button-gold">
                 Read the Complete Story
               </a>
-            </div>
-              <a href="five-hearts-one-home.html"
-                 class="button button-gold">
-                Read the Complete Story
-              </a>
+
             </div>
 
           </article>
 
-                   <!-- LAURA'S STORY -->
+
+          <!-- LAURA'S STORY -->
+
           <article class="book-card">
 
             <a href="Laura-story.html"
-               class="book-cover-link">
+               class="book-cover-link"
+               aria-label="Explore Laura's Story">
+
               <img src="Laura-story-cover.jpg"
-                   alt="Laura's Story"
-                   class="book-cover">
+                   alt="Laura's Story by M. A. Harrington"
+                   class="book-cover"
+                   loading="lazy">
             </a>
 
             <h3>Laura's Story</h3>
 
+            <p class="book-tagline">
+              Sometimes the hardest part of loving someone
+              is finding the courage to live truthfully.
+            </p>
+
             <p>
-              Sometimes the hardest part of loving someone is finding
-              the courage to live truthfully.
+              Laura has everything she was supposed to want:
+              a loving husband, a comfortable home, and a life
+              that, from the outside, appears perfectly happy.
+              But beneath the surface, she carries feelings
+              she has spent years trying to understand and hide.
+            </p>
 
-              Laura has everything she was supposed to want: a loving
-              husband, a comfortable home, and a life that, from the
-              outside, appears perfectly happy. But beneath the surface,
-              she carries feelings she has spent years trying to
-              understand and hide.
+            <p>
+              A camping trip with old friends brings her face
+              to face with a love she never expected to experience
+              so deeply. Caught between the man she married,
+              the woman she loves, and the fear of disappointing
+              those closest to her, Laura must confront love,
+              identity, acceptance and prejudice.
+            </p>
 
-              A camping trip with old friends brings her face to face
-              with a love she never expected to experience so deeply.
-              Caught between the man she married, the woman she loves,
-              and the fear of disappointing those closest to her,
-              Laura must confront love, identity, acceptance and
-              prejudice.
-
-              If love is supposed to bring us together as one, why do
-              we allow judgement and fear to keep us apart?
+            <p>
+              If love is supposed to bring us together as one,
+              why do we allow judgement and fear to keep us apart?
             </p>
 
             <div class="book-actions">
+
               <a href="Laura-story.html"
                  class="button button-outline">
                 Read the Preview
@@ -903,9 +988,12 @@
                  class="button button-gold">
                 Read the Complete Story
               </a>
+
             </div>
 
           </article>
+
+
           <!-- HOME OF AETHERA -->
 
           <article class="book-card">
@@ -914,7 +1002,7 @@
                class="book-cover-link"
                target="_blank"
                rel="noopener noreferrer"
-               aria-label="Read the preview of Home of Aethera">
+               aria-label="Explore Home of Aethera">
 
               <img src="home-of-aethera.png"
                    alt="Home of Aethera by M. A. Harrington"
@@ -951,25 +1039,26 @@
                 Read the First Five Chapters
               </a>
 
-              
-<a href="home-of-aethera.pdf"
-   class="button button-gold"
-   target="_blank"
-   rel="noopener noreferrer">
-  Read the Complete Story
-</a>
+              <a href="home-of-aethera.pdf"
+                 class="button button-gold"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Read the Complete Story
+              </a>
 
-<a href="index.html"
-   class="button button-outline">
-  Return Home
-</a>
+              <a href="index.html"
+                 class="button button-outline">
+                Return Home
+              </a>
 
-</div>
+            </div>
 
-</article>
-</div>
-</div>
- </section>        
+          </article>
+
+        </div>
+      </div>
+    </section>
+
     <section class="section contact-section" id="contact">
       <div class="section-inner">
         <span class="eyebrow">I'd love to hear from readers</span>
@@ -980,10 +1069,12 @@
           made you think, or you'd simply like to say hello,
           you're welcome to get in touch.
         </p>
+
         <a href="mailto:authormah@gmail.com"
            class="button button-gold">
           ✉ Email the Author
         </a>
+
         <p>
           You can also visit my Facebook page to follow my
           writing journey and discover new stories as they
@@ -1009,3 +1100,4 @@
   </footer>
 </body>
 </html>
+```
